@@ -1,5 +1,6 @@
 package com.planificador.taskplannerapi.controller;
 import com.planificador.taskplannerapi.model.Task;
+import com.planificador.taskplannerapi.model.TaskStatus;
 import com.planificador.taskplannerapi.service.TaskService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
@@ -16,9 +17,11 @@ public class TaskController {
         this.taskService = taskService;
     }
 
+    // GET /api/tasks              -> todas las tareas
+    // GET /api/tasks?status=DONE  -> solo las tareas con ese estado
     @GetMapping
-    public List<Task> getAll() {
-        return taskService.findAll();
+    public List<Task> getAll(@RequestParam(required = false) TaskStatus status) {
+        return taskService.findAll(status);
     }
 
     @GetMapping("/{id}")

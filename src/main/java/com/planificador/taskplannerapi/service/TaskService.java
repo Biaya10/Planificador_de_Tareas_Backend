@@ -20,6 +20,14 @@ public class TaskService {
         return taskRepository.findAll();
     }
 
+    // Filtro por estado: si no llega estado, devuelve todas las tareas
+    public List<Task> findAll(TaskStatus status) {
+        if (status == null) {
+            return taskRepository.findAll();
+        }
+        return taskRepository.findByStatus(status);
+    }
+
     public Task findById(Long id) {
         return taskRepository.findById(id)
                 .orElseThrow(() -> new TaskNotFoundException(id));
