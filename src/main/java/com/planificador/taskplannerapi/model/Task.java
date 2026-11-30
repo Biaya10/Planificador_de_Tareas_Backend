@@ -6,8 +6,8 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import java.time.LocalDate;
 
-@Entity //esto indica que es una entidad
-@Table(name = "tasks") //esto indica que la tabla es tasks
+@Entity
+@Table(name = "tasks")
 
 public class Task {
     @Id

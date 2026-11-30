@@ -8,7 +8,6 @@ import java.util.List;
 
 public interface TaskRepository extends JpaRepository<Task, Long>{
 
-    // Spring Data genera la consulta por el nombre del método:
-    // SELECT * FROM tasks WHERE status = ?
+       // SELECT * FROM tasks WHERE status = ?
     List<Task> findByStatus(TaskStatus status);
 }

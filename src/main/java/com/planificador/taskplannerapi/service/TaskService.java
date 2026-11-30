@@ -7,11 +7,10 @@ import com.planificador.taskplannerapi.repository.TaskRepository;
 import org.springframework.stereotype.Service;
 import java.util.List;
 
-@Service //esto indica que es un servicio
+@Service
 public class TaskService {
-    private final TaskRepository taskRepository; //esto indica que es un repositorio
+    private final TaskRepository taskRepository;
 
-    // Inyección por constructor: Spring pasa el repositorio automáticamente
     public TaskService(TaskRepository taskRepository) {
         this.taskRepository = taskRepository;
     }

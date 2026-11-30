@@ -8,8 +8,8 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
-@RestController //esto indica que es un controlador
-@RequestMapping("/api/tasks") //esto indica que la ruta es /api/tasks
+@RestController
+@RequestMapping("/api/tasks")
 public class TaskController {
     private final TaskService taskService;
 
@@ -17,8 +17,7 @@ public class TaskController {
         this.taskService = taskService;
     }
 
-    // GET /api/tasks              -> todas las tareas
-    // GET /api/tasks?status=DONE  -> solo las tareas con ese estado
+
     @GetMapping
     public List<Task> getAll(@RequestParam(required = false) TaskStatus status) {
         return taskService.findAll(status);

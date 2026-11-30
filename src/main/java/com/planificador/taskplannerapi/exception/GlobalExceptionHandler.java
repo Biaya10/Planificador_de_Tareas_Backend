@@ -14,7 +14,7 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-@RestControllerAdvice //esto indica que es un controlador de excepciones
+@RestControllerAdvice
 public class GlobalExceptionHandler {
     // 404: el id no existe
     @ExceptionHandler(TaskNotFoundException.class)
