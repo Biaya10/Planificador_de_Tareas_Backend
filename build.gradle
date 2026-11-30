@@ -36,3 +36,8 @@ dependencies {
 tasks.named('test') {
 	useJUnitPlatform()
 }
+
+// Evita generar un segundo .jar "plain" que confunda al Dockerfile
+tasks.named('jar') {
+	enabled = false
+}
