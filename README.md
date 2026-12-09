@@ -3,7 +3,7 @@
 API REST del Planificador de Tareas (Sprint 4), hecha con Java 21, Spring Boot y MySQL.
 
 - Frontend: https://github.com/Biaya10/Planificador_de_Tareas
-- API publicada: https://planificador-de-tareas-backend-fde7d.containers.snapdeploy.app/api/tasks
+- API publicada: https://planificador-de-tareas.amandachindoy7.workers.dev/
 
 ## Endpoints
 
